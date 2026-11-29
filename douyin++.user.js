@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         sb6657玩机器烂梗（抖音版）：原生飘屏弹幕悬停即停并显示+1与回复、玩烂梗按钮与面板默认展示最新50条烂梗/搜索发送
 // @namespace    https://sb6657.cn/
-// @version      v2026.11.11.01
+// @version      v2026.11.29.01
 // @description  sb6657玩机器烂梗（抖音版）：原生飘屏弹幕悬停即停并显示+1与回复、玩烂梗按钮与面板默认展示最新50条烂梗（支持触底自动加载下一页）/搜索发送、赞赏充电及自动检查更新/一键更新支持，兼容 live.douyin.com 与从关注页/首页进入的 www.douyin.com 直播间，支持油猴 5.5.1 及以上
 // @author       HZM
 // @match        https://live.douyin.com/*
@@ -27,7 +27,7 @@
         return;
     }
 
-    const CURRENT_VERSION = 'v2026.11.11.01';
+    const CURRENT_VERSION = GM_info.script.version;
     const SCRIPT_DOWNLOAD_URL = 'https://sb6657.cn/douyin++.user.js';
     const PLUGIN_HEADER_NAME = 'dpahjdoiaw';
     const PLUGIN_HEADER_VALUE = 'douyinpp';

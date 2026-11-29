@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         sb6657.cn斗鱼玩机器烂梗收集
 // @namespace    https://sb6657.cn/
-// @version      v2026.09.26.01
+// @version      v2026.11.29.01
 // @description  在斗鱼直播间 6657 添加玩烂梗弹幕搜索、快捷复制、一键发送、标签悬浮查看、在线投稿与自动更新功能
 // @author       sb6657.cn
 // @match        https://www.douyu.com/*
@@ -30,7 +30,7 @@
         return;
     }
 
-    const CURRENT_VERSION = 'v2026.09.26.01';
+    const CURRENT_VERSION = GM_info.script.version;
     const SCRIPT_DOWNLOAD_URL = 'https://sb6657.cn/sb6657.user.js';
     const API_QUERY_URL = 'https://api.hguofichp.cn/machine/Query';
     const API_ADD_CNT_URL = 'https://api.hguofichp.cn/machine/addCnt';
@@ -1338,7 +1338,7 @@
                 const remoteVer = cleanVer(match[1]);
                 const localVer = cleanVer(CURRENT_VERSION);
 
-                if (remoteVer !== localVer) {
+                if (remoteVer.localeCompare(localVer, 'en', { numeric: true }) > 0) {
                     if (updateBadge) updateBadge.style.display = "block";
                     showUpdateBanner(remoteVer);
                     if (isManual) {

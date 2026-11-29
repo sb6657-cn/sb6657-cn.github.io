@@ -1,12 +1,12 @@
 {
   "sb6657": {
-    "version": "v2026.09.26.01",
-    "updatedAt": "2026-09-26",
+    "version": "v2026.11.29.01",
+    "updatedAt": "2026-11-29",
     "url": "/sb6657.user.js"
   },
   "douyin": {
-    "version": "v2026.11.11.01",
-    "updatedAt": "2026-11-11",
+    "version": "v2026.11.29.01",
+    "updatedAt": "2026-11-29",
     "url": "/douyin++.user.js"
   }
 }
